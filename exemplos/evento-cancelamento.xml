@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<procEventoNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.00">
+  <evento versao="1.00">
+    <infEvento Id="ID1101113524031122233300018155001000001234100001234501">
+      <cOrgao>35</cOrgao>
+      <tpAmb>1</tpAmb>
+      <CNPJ>11222333000181</CNPJ>
+      <chNFe>35240311222333000181550010000012341000012345</chNFe>
+      <dhEvento>2024-03-16T11:00:00-03:00</dhEvento>
+      <tpEvento>110111</tpEvento>
+      <nSeqEvento>1</nSeqEvento>
+      <verEvento>1.00</verEvento>
+      <detEvento versao="1.00">
+        <descEvento>Cancelamento</descEvento>
+        <nProt>135240000012345</nProt>
+        <xJust>Cancelamento de exemplo para o leitor ignorar eventos.</xJust>
+      </detEvento>
+    </infEvento>
+  </evento>
+</procEventoNFe>
